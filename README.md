@@ -2,7 +2,7 @@
 
 # 👋 Hi, I'm Himanshu Raj
 
-### 🚀 Full Stack Developer • AI Engineer • Software Builder
+### 🚀 Full Stack Developer • Software Builder
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=25&pause=1000&color=00FF88&center=true&vCenter=true&width=1000&lines=Full+Stack+Developer;AI+Powered+Builder;JavaScript+%7C+React+%7C+Node.js;Building+Scalable+Web+Applications;Automation+%26+Software+Solutions"/>
 
